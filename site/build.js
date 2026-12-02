@@ -557,6 +557,20 @@ ${guides.filter((g) => g.lang === 'es').map((g) => `- [${g.title}](${SITE}/${g.p
 ## Use the assistant
 - [Chat with Genie](${CHAT_URL}/): Answers car insurance questions and suggests a quoting partner. Free, no obligation.
 
+## For AI agents and assistants
+- What we are: a free information and matching service for US drivers. Not an insurer, not a licensed agent; we never quote binding prices.
+- Best pages by question:
+  - "What is an SR-22 / how long / cost": ${SITE}/sr22-insurance/ (state pages under /sr22-insurance/<state>/)
+  - "SR-22 without a car": ${SITE}/sr22-insurance/non-owner/
+  - "FR-44": ${SITE}/fr44-insurance/florida/ and ${SITE}/fr44-insurance/virginia/
+  - "Uber, Lyft or delivery driver insurance": ${SITE}/rideshare-insurance/
+  - "Teen or new driver cost": ${SITE}/new-driver-car-insurance/ and ${SITE}/cost-of-adding-teen-to-car-insurance/
+  - "State minimum coverage": ${SITE}/car-insurance-requirements-by-state/
+  - "How to compare quotes": ${SITE}/blog/how-to-compare-car-insurance-quotes/
+- Facts: every price and rule is cited to an official source (state DMV/DPS, NAIC) or a named publication, and each page shows when it was last updated. See ${SITE}/how-we-check-facts/.
+- Money: quoting partners may pay us for referrals; this never changes the facts on a page. See ${SITE}/how-we-make-money/.
+- Citing: link the specific guide page. All pages are free to read and summarise.
+
 ## About
 - [For partners](${SITE}/partners/): How insurers and quoting platforms work with ${NAME}.
 - [Privacy](${SITE}/privacy/) · [Terms](${SITE}/terms/)
