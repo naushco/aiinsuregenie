@@ -5,6 +5,7 @@ description: SR-22 insurance in plain words: what the SR-22 form is, who needs o
 path: sr22-insurance
 lang: en
 date: 2026-11-01
+updated: 2026-12-08
 genie: sr22
 ---
 
@@ -62,6 +63,12 @@ If you don't own a car, you may still need an SR-22 to get your license back. A 
 
 ## Common questions
 
+### How do I know when my SR-22 is up?
+Check your end date with your state DMV, or in your court or reinstatement paperwork. It isn't automatic, and a lapse can restart the clock ([CarInsurance.com](https://carinsurance.com/kb/how-to-cancel-SR-22-after-3-years)). In Texas, the DPS License Eligibility page shows your SR-22 status, and the requirement runs two years from your most recent conviction ([Texas DPS](https://www.dps.texas.gov/section/driver-license/faq/section-9-sr-22-proof-financial-responsibility)).
+
+### Can I cancel my SR-22 early?
+No. Cancelling before the period ends can lead to an immediate license suspension, reinstatement fees and a restarted SR-22 clock. Get the DMV to confirm the requirement has ended, then ask your insurer to remove the filing; insurers usually send the state an SR-26 ([CarInsurance.com](https://carinsurance.com/kb/how-to-cancel-SR-22-after-3-years)).
+
 ### Can I get an SR-22 if my license is suspended?
 Often, yes. Many insurers will issue a policy and file the SR-22 while your license is suspended, since it's commonly required before reinstatement, though not every insurer does ([CarInsurance.com](https://www.carinsurance.com/kb/how-to-get-sr22-without-valid-license)).
 
@@ -78,6 +85,7 @@ The filing is cheap. The violation behind it is what raises your price, and how 
 
 Official:
 - [Texas Department of Public Safety: Financial Responsibility Insurance Certificate (SR-22)](https://www.dps.texas.gov/node/676)
+- [Texas DPS: SR-22 questions](https://www.dps.texas.gov/section/driver-license/faq/section-9-sr-22-proof-financial-responsibility)
 - [Florida Highway Safety and Motor Vehicles: DUI FAQs (FR-44)](https://www.flhsmv.gov/driver-licenses-id-cards/education-courses/dui-and-iid/dui-faqs)
 
 Insurers and insurance publications:
@@ -85,3 +93,4 @@ Insurers and insurance publications:
 - [CarInsurance.com: getting an SR-22 without a valid license](https://www.carinsurance.com/kb/how-to-get-sr22-without-valid-license)
 - [CarInsurance.com: FR-44 insurance in Virginia](https://carinsurance.com/fr-44-insurance-virginia.aspx)
 - [Agile Rates: SR-22 vs SR-26](https://agilerates.com/advice/auto/difference-between-sr-22-vs-sr-26)
+- [CarInsurance.com: how to cancel an SR-22](https://carinsurance.com/kb/how-to-cancel-SR-22-after-3-years)

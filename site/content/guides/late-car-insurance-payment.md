@@ -5,7 +5,7 @@ description: Missed a car insurance payment? How grace periods work, how much no
 path: late-car-insurance-payment
 lang: en
 date: 2026-11-11
-updated: 2026-11-15
+updated: 2026-12-08
 genie: late-pay
 ---
 
@@ -54,7 +54,7 @@ A cancelled policy means a **lapse** in coverage. Insurers report cancellations 
 
 ## Common questions
 
-### What happens if my car insurance payment is late?
+### What happens if you miss a car insurance payment?
 You usually have a grace period to pay. If you don't, the insurer sends a cancellation notice, then cancels on the date shown if you still haven't paid.
 
 ### How long is the grace period for car insurance?
