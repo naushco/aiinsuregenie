@@ -17,7 +17,7 @@ genie: late-pay
 
 A grace period is the time after a missed payment when you can still pay before your policy is cancelled. If you pay within it, your coverage continues as normal ([Insurance.com](https://www.insurance.com/auto-insurance/car-insurance-grace-period)).
 
-- **Length varies.** It depends on your insurer and state. Some are as short as a day, many are up to 30 days. Check your policy documents or ask your insurer.
+- **Usually 10 to 20 days.** It depends on your insurer and state, and not every state requires one ([Experian](https://www.experian.com/blogs/ask-experian/what-is-car-insurance-grace-period/)). Some are as short as a day, a few up to 30 days. Check your policy documents or ask your insurer.
 - **You're still covered.** An accident during the grace period is covered. After it ends, you're paying for damage you cause yourself.
 - **Late fees.** Some insurers charge one, and may waive it if it's your first missed payment.
 - **Your due date doesn't move.** Paying late can leave you with two payments in the same month.
@@ -77,5 +77,6 @@ Call your insurer before the cancellation date. Ask about a later due date or pa
 
 ## Sources
 
+- [Experian: what is a car insurance grace period?](https://www.experian.com/blogs/ask-experian/what-is-car-insurance-grace-period/)
 - [Insurance.com: car insurance grace periods](https://www.insurance.com/auto-insurance/car-insurance-grace-period)
 - [Policygenius: car insurance cancellation laws by state](https://www.policygenius.com/auto-insurance/car-insurance-cancellation-laws-by-state/)

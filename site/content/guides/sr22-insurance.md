@@ -61,6 +61,14 @@ If you don't own a car, you may still need an SR-22 to get your license back. A 
 4. **Confirm the state received it,** then finish any reinstatement steps.
 5. **Keep the policy active for the whole period.** Automatic payments help.
 
+## Get SR-22 insurance quotes
+
+Not every insurer files SR-22s. Prices for the same driver vary a lot between insurers, so [compare at least three quotes](/blog/how-to-compare-car-insurance-quotes/).
+
+1. **Have ready:** your state, the court or DMV notice, your driver's license number, and the car (or say you don't have one).
+2. **Ask each insurer:** do you file SR-22s in my state, what is the filing fee, and how soon will you file it?
+3. **[Start an SR-22 quote with Genie](https://chat.aiinsuregenie.com/#start=quote&situation=sr22)**. Genie asks a few questions and points you to a quoting partner. Quotes and final prices come from the partner or insurer, not from us.
+
 ## Common questions
 
 ### How do I know when my SR-22 is up?

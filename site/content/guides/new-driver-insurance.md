@@ -15,17 +15,17 @@ genie: new-driver
 
 ## What young drivers pay, by age
 
-Average yearly rates for a sample driver with a clean record ([CarInsurance.com](https://www.carinsurance.com/average-rates-by-age.aspx), 2026 data from Quadrant Information Services):
+Average rates for a sample driver (monthly figures are the yearly average divided by 12) with a clean record ([CarInsurance.com](https://www.carinsurance.com/average-rates-by-age.aspx), 2026 data from Quadrant Information Services):
 
-| Age | Full coverage | State minimum |
-|---|---|---|
-| 16 | $10,387 | $3,302 |
-| 17 | $8,614 | $2,726 |
-| 18 | $7,498 | $2,300 |
-| 19 | $5,718 | $1,723 |
-| 20 | $5,173 | $1,521 |
-| 21 | $4,215 | $1,220 |
-| 25 | $3,044 | $860 |
+| Age | Full coverage, per year | Per month | State minimum, per year | Per month |
+|---|---|---|---|---|
+| 16 | $10,387 | $866 | $3,302 | $275 |
+| 17 | $8,614 | $718 | $2,726 | $227 |
+| 18 | $7,498 | $625 | $2,300 | $192 |
+| 19 | $5,718 | $476 | $1,723 | $144 |
+| 20 | $5,173 | $431 | $1,521 | $127 |
+| 21 | $4,215 | $351 | $1,220 | $102 |
+| 25 | $3,044 | $254 | $860 | $72 |
 
 Full coverage here means 100/300/100 liability plus collision and comprehensive with $500 deductibles. Your price will differ by state, car, insurer and driving record. Teen boys usually pay more than teen girls, by as much as 9% at age 16, and the gap narrows to about 2.5% by 19 ([The Zebra](https://www.thezebra.com/resources/car-insurance/teen-driving-report/)).
 
@@ -58,6 +58,14 @@ Most families don't pay more while a teen only has a permit, but you should **ca
 
 If you're an adult buying your first policy, little history usually means a higher price at first. The age-25 figures above assume a driver with a clean record and years behind the wheel, so a first-time driver at 25 or older can expect to pay more than that at the start. Compare several insurers, ask about every discount, and keep a clean record. Each year without claims or tickets helps.
 
+## Get car insurance quotes for a new or teen driver
+
+Ask for quotes both ways: the teen added to your policy, and on a policy of their own. Prices for the same driver vary a lot between insurers, so [compare at least three quotes](/blog/how-to-compare-car-insurance-quotes/).
+
+1. **Have ready:** each driver's date of birth, license or permit date, grades (for a good student discount) and the car they'll drive.
+2. **Ask each insurer:** what does adding this driver cost per month, which discounts apply (good student, driver's ed, telematics), and which car is cheapest to put them on?
+3. **[Start a new-driver quote with Genie](https://chat.aiinsuregenie.com/#start=quote&situation=new-driver)**. Genie asks a few questions and points you to a quoting partner. Quotes and final prices come from the partner or insurer, not from us.
+
 ## Common questions
 
 ### How much is car insurance for a 16-year-old?
@@ -78,6 +86,12 @@ Usually cheaper to add them to yours ([Insurance Information Institute](https://
 ### How much does adding a teen raise my insurance?
 Often 50% to 100% ([Insurance Information Institute](https://www.iii.org/article/background-on-teen-drivers)). Discounts and the car the teen drives can bring that down.
 
+### How much is teenage car insurance per month?
+On average about $866 a month for full coverage at 16, $718 at 17 and $625 at 18, or about $275, $227 and $192 a month for state minimum coverage (yearly averages from [CarInsurance.com](https://www.carinsurance.com/average-rates-by-age.aspx) divided by 12). Adding a teen to a parent's policy usually costs less than that.
+
+### Can a teen under 18 get their own car insurance policy?
+Usually not. Minors generally can't sign a binding contract, so most 16- and 17-year-olds are added to a parent's policy instead. Emancipated minors can often buy their own, sometimes only through an agent, and some insurers don't quote drivers under 18 at all ([Policygenius](https://www.policygenius.com/auto-insurance/can-a-teenager-get-their-own-car-insurance-policy/)).
+
 ### At what age does car insurance go down?
 Prices fall steadily through the teens and early 20s. On average, full coverage drops from about $10,387 at 16 to about $3,044 at 25 ([CarInsurance.com](https://www.carinsurance.com/average-rates-by-age.aspx)).
 
@@ -96,6 +110,7 @@ Official and nonprofit:
 - [Insurance Information Institute: background on teen drivers](https://www.iii.org/article/background-on-teen-drivers)
 
 Rate studies:
+- [Policygenius: can a teenager get their own car insurance policy?](https://www.policygenius.com/auto-insurance/can-a-teenager-get-their-own-car-insurance-policy/)
 - [CarInsurance.com: average car insurance rates by age](https://www.carinsurance.com/average-rates-by-age.aspx)
 - [The Zebra: teen driving report](https://www.thezebra.com/resources/car-insurance/teen-driving-report/)
 - [Experian: do permit drivers need insurance?](https://www.experian.com/blogs/ask-experian/do-permit-drivers-need-insurance/)

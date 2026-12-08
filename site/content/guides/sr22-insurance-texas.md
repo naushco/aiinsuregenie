@@ -84,6 +84,14 @@ If you don't own a car, DPS suggests asking an insurer about a **Texas non-owner
 4. Pay the $100 reinstatement fee and any other fees DPS lists.
 5. Keep the policy active for the full two years.
 
+## Get SR-22 insurance quotes in Texas
+
+Texas SR-22s are filed with DPS by your insurer. Prices for the same driver vary a lot between insurers, so [compare at least three quotes](/blog/how-to-compare-car-insurance-quotes/).
+
+1. **Have ready:** the DPS or court notice, your Texas driver's license number, and the car (or say you don't have one).
+2. **Ask each insurer:** will you file the SR-22 with Texas DPS, what is the filing fee, and when will you file it?
+3. **[Start a Texas SR-22 quote with Genie](https://chat.aiinsuregenie.com/#start=quote&situation=sr22&state=Texas)**. Genie asks a few questions and points you to a quoting partner. Quotes and final prices come from the partner or insurer, not from us.
+
 ## Common questions
 
 ### Does an insurance card count instead of an SR-22 in Texas?

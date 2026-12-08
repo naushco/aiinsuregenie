@@ -5,7 +5,7 @@ description: How to get an SR-22 without a car: non-owner SR-22 insurance costs 
 path: sr22-insurance/non-owner
 lang: en
 date: 2026-11-01
-updated: 2026-11-24
+updated: 2026-12-08
 genie: sr22
 ---
 
@@ -68,6 +68,14 @@ Texas DPS accepts an SR-22 on a non-owner policy for drivers who don't own a veh
 3. **Ask for the SR-22 filing** when you buy, and confirm the state received it.
 4. **Keep it active the whole time.** If it lapses, your insurer must tell the state.
 5. **Switch to a regular policy** with the SR-22 attached if you buy a car.
+
+## Get non-owner SR-22 quotes
+
+Fewer insurers sell non-owner policies, and many sell them only by phone. Prices for the same driver vary a lot between insurers, so [compare at least three quotes](/blog/how-to-compare-car-insurance-quotes/).
+
+1. **Have ready:** your state, the court or DMV notice and your driver's license number. Say up front that you don't own a car.
+2. **Ask each insurer:** do you sell non-owner policies, will you file the SR-22 in my state, and what is the filing fee?
+3. **[Start a non-owner SR-22 quote with Genie](https://chat.aiinsuregenie.com/#start=quote&situation=sr22)**. Genie asks a few questions and points you to a quoting partner. Quotes and final prices come from the partner or insurer, not from us.
 
 ## Common questions
 
