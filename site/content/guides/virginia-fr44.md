@@ -5,7 +5,7 @@ description: Virginia FR-44 in plain words: who needs it after a DUI, the 100/20
 path: fr44-insurance/virginia
 lang: en
 date: 2026-11-11
-updated: 2026-11-15
+updated: 2026-12-08
 genie: fr44-va
 ---
 
@@ -68,6 +68,14 @@ You still have to file. If you don't own a vehicle, the DMV requires an **operat
 2. **Buy a policy with at least the FR-44 limits** above.
 3. **Your insurer files it with the DMV electronically.** You don't file it yourself ([Virginia DMV](https://www.dmv.virginia.gov/sites/default/files/forms/dmv292.pdf)).
 4. **Complete the DMV's other reinstatement steps,** such as fees. Check your compliance summary at dmv.virginia.gov.
+
+## Get FR-44 insurance quotes in Virginia
+
+Not every insurer files FR-44s with the Virginia DMV. Prices for the same driver vary a lot between insurers, so [compare at least three quotes](/blog/how-to-compare-car-insurance-quotes/).
+
+1. **Have ready:** the court or DMV notice, your Virginia driver's license number and the car.
+2. **Ask each insurer:** do you file FR-44s in Virginia, what is the filing fee, and when will you file it?
+3. **[Start a Virginia FR-44 quote with Genie](https://chat.aiinsuregenie.com/#start=quote&situation=sr22&state=Virginia)**. Genie asks a few questions and points you to a quoting partner. Quotes and final prices come from the partner or insurer, not from us.
 
 ## Common questions
 

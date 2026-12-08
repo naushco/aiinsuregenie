@@ -58,6 +58,14 @@ The filing fee is usually a one-time **$15 to $50**. The real cost is the higher
 4. **Consider a non-owner SR-22** if you don't own a car. It's usually cheaper. See our [non-owner SR-22 guide](/sr22-insurance/non-owner/).
 5. **Ask about discounts:** paying in full, defensive driving courses, bundling and paperless billing.
 
+## Get cheap SR-22 quotes in Texas
+
+The cheapest insurer for one driver is often not the cheapest for another. Prices for the same driver vary a lot between insurers, so [compare at least three quotes](/blog/how-to-compare-car-insurance-quotes/).
+
+1. **Have ready:** the DPS or court notice, your Texas driver's license number, your ZIP code and the car.
+2. **Ask each insurer:** what is the total price with the SR-22 filing fee, and is there a discount for paying in full?
+3. **[Start a Texas SR-22 quote with Genie](https://chat.aiinsuregenie.com/#start=quote&situation=sr22&state=Texas)**. Genie asks a few questions and points you to a quoting partner. Quotes and final prices come from the partner or insurer, not from us.
+
 ## Common questions
 
 ### Who has the cheapest SR-22 insurance in Texas?

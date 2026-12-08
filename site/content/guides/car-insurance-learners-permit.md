@@ -5,6 +5,7 @@ description: Do permit drivers need car insurance? How a parent's policy covers 
 path: car-insurance-learners-permit
 lang: en
 date: 2026-11-11
+updated: 2026-12-08
 genie: new-driver
 ---
 
@@ -52,6 +53,9 @@ If you're an adult with a permit and no insured household car, you'll usually ne
 
 ### Can you get car insurance with a learner's permit?
 Yes. Most teens are covered through a parent's policy. A permit holder who is an adult, doesn't live with an insured parent, or owns a car can usually buy their own policy ([Experian](https://www.experian.com/blogs/ask-experian/do-permit-drivers-need-insurance/)).
+
+### How much is car insurance for a learner driver?
+Usually little or nothing extra while they only have a permit. The big increase comes when the teen gets licensed, when adding them can raise a parent's premium by 50% to 100% ([Insurance Information Institute](https://www.iii.org/article/background-on-teen-drivers)).
 
 ### Do I have to add my permit driver to my insurance?
 It depends on your insurer. Some cover permit drivers automatically, others require listing them. Call before your teen starts driving ([Insurance Information Institute](https://www.iii.org/article/auto-insurance-for-teen-drivers)).

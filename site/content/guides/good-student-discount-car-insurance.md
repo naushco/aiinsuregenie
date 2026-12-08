@@ -5,6 +5,7 @@ description: How the good student discount works: who qualifies, how much each i
 path: good-student-discount-car-insurance
 lang: en
 date: 2026-11-19
+updated: 2026-12-08
 genie: new-driver
 ---
 
@@ -14,15 +15,17 @@ genie: new-driver
 
 ## Good student discount by insurer
 
-Per [Insurify](https://insurify.com/car-insurance/discounts/good-student-discount/):
+Per [MoneyGeek](https://www.moneygeek.com/insurance/auto/good-student-discounts/) (updated November 2026). Savings are MoneyGeek's estimates on a teen premium, not guaranteed:
 
-| Insurer | Discount | Main requirements |
-|---|---|---|
-| State Farm | Up to 25% | Varies by state, often a B average / 3.0 GPA or top 20% of class |
-| GEICO | 15% | Full-time student with a B average or better |
-| Progressive | About 10% on average | Full-time, under 23, B average, on a family policy |
-| USAA | Up to 10% | Full-time, under 25, B average, 3.0 GPA, top 20% or dean's list |
-| Allstate | Not published | Under 25, unmarried, 2.7 GPA or other options |
+| Insurer | Discount | Est. yearly saving | Main requirements |
+|---|---|---|---|
+| State Farm | Up to 25% | $540 | 3.0 GPA plus top 20%, dean's list or honor roll; under 25; full-time |
+| Allstate | 22.5% | $594 | 2.7 GPA; under 25 and unmarried; full-time |
+| GEICO | Up to 15% | $378 | B average or dean's list; full-time |
+| Nationwide | About 15% | $279 | 3.0 GPA; age 16 to 24; full-time |
+| Travelers | 12% | $238 | Not listed |
+| Progressive | About 7.5% (5% minimum) | $180 | 3.0 GPA; under 23; full-time; not in California |
+| USAA | Up to 10% | $148 | Military families; 3.0 GPA or top 20%; age 16 to 25 |
 
 American Family, Farmers, Nationwide and Travelers also offer it, with rules that vary by state.
 
@@ -62,4 +65,5 @@ Yes, at most insurers, if they're full-time and meet the grade and age rules.
 
 ## Sources
 
+- [MoneyGeek: good student discounts by insurer (updated November 2026)](https://www.moneygeek.com/insurance/auto/good-student-discounts/)
 - [Insurify: good student discount (updated March 2026)](https://insurify.com/car-insurance/discounts/good-student-discount/)

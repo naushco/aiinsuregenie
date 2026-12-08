@@ -5,7 +5,7 @@ description: Florida FR-44 explained in plain words. Who needs it after a DUI, t
 path: fr44-insurance/florida
 lang: en
 date: 2026-11-01
-updated: 2026-11-11
+updated: 2026-12-08
 genie: sr22-fl
 ---
 
@@ -58,6 +58,14 @@ These are estimates for a sample driver. Your quote depends on your record, car,
 3. Buy at least 100/300/50 coverage and ask the insurer to file the FR-44.
 4. Finish the other reinstatement steps on your notice.
 5. Keep the policy active for the full three years.
+
+## Get FR-44 insurance quotes in Florida
+
+FR-44 limits are much higher than Florida's usual minimums, so prices vary widely. Prices for the same driver vary a lot between insurers, so [compare at least three quotes](/blog/how-to-compare-car-insurance-quotes/).
+
+1. **Have ready:** the court or FLHSMV notice, your Florida driver's license number and the car.
+2. **Ask each insurer:** do you file FR-44s in Florida, what is the filing fee, and can I pay monthly?
+3. **[Start a Florida FR-44 quote with Genie](https://chat.aiinsuregenie.com/#start=quote&situation=sr22&state=Florida)**. Genie asks a few questions and points you to a quoting partner. Quotes and final prices come from the partner or insurer, not from us.
 
 ## Common questions
 

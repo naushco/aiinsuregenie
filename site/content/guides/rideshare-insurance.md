@@ -5,7 +5,7 @@ description: How much rideshare insurance costs in 2026 (about 10–20% more, ch
 path: rideshare-insurance
 lang: en
 date: 2026-11-01
-updated: 2026-11-24
+updated: 2026-12-08
 genie: rideshare
 ---
 
@@ -74,6 +74,14 @@ A standard personal policy generally won't cover delivery driving. Most rideshar
 3. **Compare prices.** One source reports add-ons from some insurers at roughly $10–$20 a month, while others add a percentage to your premium ([The Rideshare Guy](https://therideshareguy.com/rideshare-insurance/)).
 4. **Ask the app** about its policy: liability amounts, deductibles, and how to report a claim ([NAIC](https://content.naic.org/article/consumer-insight-uber-or-lyft-protect-yourself-when-ridesharing)).
 5. **Carry proof** of the app's coverage in your car while logged in, as many states require ([NAIC](https://content.naic.org/article/consumer-insight-uber-or-lyft-protect-yourself-when-ridesharing)).
+
+## Get rideshare insurance quotes
+
+Not every insurer sells a rideshare add-on in every state. Prices for the same driver vary a lot between insurers, so [compare at least three quotes](/blog/how-to-compare-car-insurance-quotes/).
+
+1. **Have ready:** your current policy, which apps you drive for, and roughly how many hours a week.
+2. **Ask each insurer:** do you sell a rideshare endorsement in my state, what does it add per month, and does it cover the time I'm waiting for a request?
+3. **[Start a rideshare quote with Genie](https://chat.aiinsuregenie.com/#start=quote&situation=rideshare)**. Genie asks a few questions and points you to a quoting partner. Quotes and final prices come from the partner or insurer, not from us.
 
 ## Common questions
 
