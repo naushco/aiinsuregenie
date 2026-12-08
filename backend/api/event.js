@@ -11,7 +11,9 @@ const insights = require("../lib/insights.js");
 var TYPES = ["chat_started", "chat_resumed", "step_answered", "question_asked", "chat_left", "match_shown", "no_match", "partner_click", "call_request", "email_signup",
   // Genie 2.x journey events
   "qualification_complete", "quote_requested", "quote_requested_pending_confirmation", "quote_review_confirmed",
-  "quote_review_continue", "quote_to_advisor", "advisor_to_quote"];
+  "quote_review_continue", "quote_to_advisor", "advisor_to_quote",
+  // Quote page (/quote/) on the website
+  "qp_view", "qp_zip", "qp_partner_open", "qp_call"];
 var META = { match_shown: "ViewContent", partner_click: "Lead", call_request: "Contact", email_signup: "Subscribe" };
 var hits = {};
 function rateLimited(who) {

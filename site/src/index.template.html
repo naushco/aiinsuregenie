@@ -328,6 +328,10 @@ body.home2.has-resume .mcta { display: none !important; }
 @media (prefers-reduced-motion: reduce) { .home2 * { transition: none !important; } }
 .home2 .mcta .btn { background: var(--gold); color: var(--navy); border-color: var(--gold); border-radius: 999px; font-weight: 700; }
 @media (max-width: 959.98px) { body.home2.has-mcta .h-foot { padding-bottom: 72px; } }
+.h-links .ask-genie { border-color: rgba(255,255,255,.55); color: #fff !important; }
+.h-links .ask-genie:hover { background: rgba(255,255,255,.08); border-color: #fff; }
+.mcta-ask { color: var(--navy); font-weight: 600; text-decoration: underline; text-underline-offset: 3px; white-space: nowrap; }
+@media (max-width: 760px) { .h-links .ask-genie { display: none; } }
 </style>
 </head>
 <body class="home2">
@@ -341,7 +345,8 @@ body.home2.has-resume .mcta { display: none !important; }
       <a href="#tools">Free tools</a>
       <a href="/blog/">Guides</a>
       <a class="es" href="/es/" hreflang="es" lang="es">Español</a>
-      <a class="h-btn caps" href="https://chat.aiinsuregenie.com/#start=quote" rel="noopener">Get my quote</a>
+      <a class="h-btn ghost ask-genie" href="https://chat.aiinsuregenie.com/" rel="noopener">Ask Genie</a>
+      <a class="h-btn caps" href="/quote/" data-qp="top">Get my quote</a>
     </div>
   </nav>
 </header>
@@ -599,7 +604,7 @@ body.home2.has-resume .mcta { display: none !important; }
   <span class="t"><b id="h-resume-t">Continue your match</b><small id="h-resume-s">Saved on this device</small></span>
   <span class="go" id="h-resume-go">Continue</span>
 </a>
-<div class="mcta" id="mcta" aria-hidden="true"><small>Free. No obligation.</small><a class="btn btn-sun" href="https://chat.aiinsuregenie.com/#start=quote" rel="noopener" tabindex="-1">Get my quote →</a></div>
+<div class="mcta" id="mcta" aria-hidden="true"><a class="mcta-ask" href="https://chat.aiinsuregenie.com/" rel="noopener" tabindex="-1">Ask Genie</a><a class="btn btn-sun" href="/quote/" data-qp="sticky" tabindex="-1">Get my quote →</a></div>
 
 <footer class="h-foot">
   <div class="h-wrap">

@@ -587,6 +587,7 @@ function FunnelTab({ token, partners }) {
   var s = d.sessions, base = s.chat_started || 0;
   var sp = d.steps_passed || {};
   var rows = [["Chats started", s.chat_started], ["Answered: state", sp.state], ["Answered: situation", sp.sit], ["Answered: car", sp.year], ["Answered: coverage", sp.cov], ["Answered: timing", sp.when], ["Match shown", s.match_shown], ["Partner clicked", s.partner_click], ["Call requested", s.call_request], ["Email sign-ups", s.email_signup], ["No partner available", s.no_match], ["Asked a question", s.question_asked], ["Closed chat mid-way", s.chat_left]];
+  var qrows = [["Quote page visits", s.qp_view], ["ZIP entered", s.qp_zip], ["Partner form opened", s.qp_partner_open], ["Call an agent tapped", s.qp_call]], qbase = s.qp_view || 0;
   var name = function (id) { var p = partners.filter(function (x) { return x.id === id; })[0]; return p ? p.name : id; };
   return (
     <div style={{ display: "flex", flexDirection: "column", gap: 12 }}>
@@ -601,6 +602,15 @@ function FunnelTab({ token, partners }) {
           <div key={r[0]} style={{ marginBottom: 10 }}>
             <div style={{ display: "flex", justifyContent: "space-between", fontSize: 12, color: "#4a5a70", marginBottom: 4 }}><span>{r[0]}</span><span style={{ fontFamily: "'JetBrains Mono',monospace", fontWeight: 700, color: "#0f1b2d" }}>{(r[1] || 0).toLocaleString()} <span style={{ color: "#6b7a90", fontWeight: 500 }}>({pct}%)</span></span></div>
             <div style={{ height: 8, background: "#f2f5f9", borderRadius: 4, overflow: "hidden" }}><div style={{ width: pct + "%", height: "100%", background: r[0] === "No partner available" ? "#b45309" : "#1e3a5f", borderRadius: 4 }} /></div>
+          </div>
+        ); })}
+      </div>
+      <div style={card}>
+        <div style={h3}>Quote page funnel (aiinsuregenie.com/quote)</div>
+        {qrows.map(function (r) { var pct = qbase ? Math.round((r[1] || 0) / qbase * 100) : 0; return (
+          <div key={r[0]} style={{ marginBottom: 10 }}>
+            <div style={{ display: "flex", justifyContent: "space-between", fontSize: 12, color: "#4a5a70", marginBottom: 4 }}><span>{r[0]}</span><span style={{ fontFamily: "'JetBrains Mono',monospace", fontWeight: 700, color: "#0f1b2d" }}>{(r[1] || 0).toLocaleString()}{qbase ? " · " + pct + "%" : ""}</span></div>
+            <div style={{ height: 8, background: "#f2f5f9", borderRadius: 4, overflow: "hidden" }}><div style={{ width: pct + "%", height: "100%", background: "#1e3a5f", borderRadius: 4 }} /></div>
           </div>
         ); })}
       </div>

@@ -287,7 +287,8 @@ const headerEs = header
   .replace('<a href="/partners/">For partners</a>', '')
   .replace('<a href="/#faq">FAQ</a>', '<a href="/es/#preguntas">Preguntas</a>')
   .replace('<a class="lang" href="/es/" hreflang="es" lang="es">Español</a>', '<a class="lang" href="/" hreflang="en" lang="en">English</a>')
-  .replace('>Get my quote</a>', '>Obtener mi cotización</a>');
+  .replace('<a href="https://chat.aiinsuregenie.com/" rel="noopener">Ask Genie</a>', '<a href="https://chat.aiinsuregenie.com/#lang=es" rel="noopener">Pregunte a Genie</a>')
+  .replace('<a class="btn" href="/quote/">Get my quote</a>', '<a class="btn" href="https://chat.aiinsuregenie.com/#start=quote&lang=es" rel="noopener">Obtener mi cotización</a>');
 let es = read('src/es.template.html');
 es = es.replace('{{HEADER}}', headerEs).replace('{{FOOTER}}', footer).replace('{{MENU_SCRIPT}}', menuScript)
   .replace('<link rel="stylesheet" href="/styles.css">', brandHead + '\n' + langLinks + '\n<link rel="stylesheet" href="/styles.css">');
@@ -334,6 +335,30 @@ fs.writeFileSync(path.join(dist, 'do-not-sell', 'index.html'), head({
 // ---------- static assets ----------
 fs.copyFileSync(path.join(root, 'src/styles.css'), path.join(dist, 'styles.css'));
 for (const f of fs.readdirSync(path.join(root, 'public'))) fs.copyFileSync(path.join(root, 'public', f), path.join(dist, f));
+
+// ---------- quote page (/quote/): ZIP first, then the partner's quote form ----------
+// Fill these in when a partner sends their form. mode: 'iframe' (their embed URL shown inside our page),
+// 'link' (button opens their hosted form), or 'none' (no partner yet: continues to Genie's matching).
+// Add ?demo=1 to the page URL to show partners where their form will sit.
+const QUOTE = {
+  mode: 'none',
+  partnerName: '',
+  url: '',
+  zipParam: 'zip',      // the partner's ZIP field in their link, e.g. 'zip' or 'postal_code'
+  subParam: 'sub',      // the partner's sub-ID field, filled with our anonymous visit ID
+  stateParam: '',
+  callNumber: '',       // pay-per-call number; the "Call an agent" button stays hidden until set
+  index: false          // allow search engines once a partner form is live
+};
+{
+  const html = read('src/quote.template.html')
+    .replace('{{ROBOTS}}', QUOTE.index ? 'index, follow' : 'noindex, follow')
+    .replace(/\{\{URL\}\}/g, `${SITE}/quote/`)
+    .replace('{{BRAND_HEAD}}', brandHead)
+    .replace('{{CONFIG}}', JSON.stringify({ mode: QUOTE.mode, partnerName: QUOTE.partnerName, url: QUOTE.url, zipParam: QUOTE.zipParam, subParam: QUOTE.subParam, stateParam: QUOTE.stateParam, callNumber: QUOTE.callNumber }).replace(/</g, '\\u003c'));
+  fs.mkdirSync(path.join(dist, 'quote'), { recursive: true });
+  fs.writeFileSync(path.join(dist, 'quote', 'index.html'), html);
+}
 
 // ---------- ad landing pages (/go/...) — noindex, built for Meta ads ----------
 // Paste your Meta Pixel ID here when you have one; nothing loads until it's set.
