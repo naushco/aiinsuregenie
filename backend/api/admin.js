@@ -25,7 +25,7 @@ module.exports = async function handler(req, res) {
       // Events from the chat, counted per unique chat session so repeats don't inflate numbers.
       var raw = (await kv(["LRANGE", "events", "0", "49999"])) || [];
       var since0 = new Date(Date.now() - days * 86400000).toISOString();
-      var steps = ["chat_started", "match_shown", "no_match", "partner_click", "call_request", "email_signup", "question_asked", "chat_left"];
+      var steps = ["chat_started", "match_shown", "no_match", "partner_click", "call_request", "email_signup", "question_asked", "chat_left", "qp_view", "qp_zip", "qp_partner_open", "qp_call"];
       var bySteps = {};
       var sess = {}, byDay = {}, byCampaign = {}, byPartner = {}, byState = {};
       steps.forEach(function (t) { sess[t] = {}; });

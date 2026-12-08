@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Compare Car Insurance Quotes | AI InsureGenie</title>
+<meta name="description" content="Enter your ZIP code and fill in one short form from our licensed quoting partner to compare car insurance options in your area. Free, no obligation.">
+<meta name="robots" content="{{ROBOTS}}">
+<link rel="canonical" href="{{URL}}">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Compare Car Insurance Quotes | AI InsureGenie">
+<meta property="og:url" content="{{URL}}">
+<meta name="theme-color" content="#0b2a5b">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+{{BRAND_HEAD}}
+<style>
+:root { --navy: #0b2a5b; --gold: #ffb51e; --gold-2: #ffc247; --blue: #1f5fd6; --tint: #eaf1ff; --ink: #0e1b33; --mute: #5a667a; --line: #e6ebf2; }
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body { margin: 0; font-family: Inter, system-ui, sans-serif; color: var(--ink); background: #f6f8fb; }
+a { color: inherit; }
+[hidden] { display: none !important; }
+.top { background: var(--navy); color: #fff; }
+.bar { max-width: 1120px; margin: 0 auto; padding: 14px 20px; display: flex; align-items: center; gap: 12px; }
+.brand { display: flex; align-items: center; gap: 10px; font: 700 20px 'Plus Jakarta Sans', sans-serif; text-decoration: none; color: #fff; margin-right: auto; white-space: nowrap; }
+.brand img { width: 34px; height: 34px; border-radius: 9px; }
+.brand b { color: var(--gold); font-weight: 700; }
+.pb { display: inline-flex; align-items: center; gap: 8px; min-height: 42px; padding: 0 16px; border-radius: 999px; font: 700 14px 'Plus Jakarta Sans', sans-serif; text-decoration: none; white-space: nowrap; }
+.pb-ask { border: 1.5px solid rgba(255,255,255,.55); color: #fff; }
+.pb-ask:hover { background: rgba(255,255,255,.08); border-color: #fff; }
+.pb-call { background: #fff; color: var(--navy); }
+.sm { display: none; }
+/* ZIP page */
+.hero { max-width: 1120px; margin: 0 auto; padding: 44px 20px 64px; display: grid; grid-template-columns: 1.1fr .9fr; gap: 48px; align-items: center; }
+.pill { display: inline-block; background: rgba(255,255,255,.1); padding: 7px 14px; border-radius: 999px; font: 600 13px 'Plus Jakarta Sans', sans-serif; }
+h1 { font: 800 46px/1.06 'Plus Jakarta Sans', sans-serif; letter-spacing: -.02em; margin: 12px 0 14px; }
+h1 span { color: #9cc2ff; }
+.lede { color: rgba(255,255,255,.8); font-size: 17px; line-height: 1.55; margin: 0 0 22px; max-width: 520px; }
+.zip { background: #fff; border-radius: 20px; padding: 8px; display: flex; gap: 8px; max-width: 520px; box-shadow: 0 18px 50px rgba(0,0,0,.25); }
+.zip input { flex: 1; min-width: 0; border: 0; font: 500 19px Inter, sans-serif; padding: 0 16px; outline: 0; color: var(--ink); background: transparent; }
+.go { min-height: 58px; padding: 0 26px; border: 0; border-radius: 14px; background: var(--gold); color: var(--navy); font: 800 16px 'Plus Jakarta Sans', sans-serif; letter-spacing: .03em; text-transform: uppercase; white-space: nowrap; cursor: pointer; }
+.go:hover { background: var(--gold-2); }
+.err { color: #ffd3d3; font-size: 14px; margin: 10px 0 0; min-height: 20px; }
+.ticks { display: flex; flex-wrap: wrap; gap: 8px 20px; margin-top: 8px; color: rgba(255,255,255,.85); font-size: 14.5px; }
+.ticks span::before { content: "\2713  "; color: #7fd1b0; font-weight: 700; }
+.side { background: rgba(255,255,255,.06); border: 1px solid rgba(255,255,255,.12); border-radius: 22px; padding: 24px; }
+.side h2 { font: 700 18px 'Plus Jakarta Sans', sans-serif; margin: 0 0 14px; }
+.st { display: flex; gap: 12px; margin: 0 0 14px; color: rgba(255,255,255,.85); font-size: 15px; line-height: 1.45; }
+.st i { flex: none; width: 28px; height: 28px; border-radius: 50%; background: var(--gold); color: var(--navy); display: grid; place-items: center; font: 800 13px 'Plus Jakarta Sans', sans-serif; font-style: normal; }
+.wrap { max-width: 1120px; margin: 0 auto; padding: 0 20px; }
+.gen { margin-top: 24px; background: #fff; border: 1px solid var(--line); border-radius: 18px; padding: 18px 20px; display: flex; align-items: center; gap: 14px; }
+.gen img { width: 42px; height: 42px; border-radius: 11px; }
+.gen div { flex: 1; }
+.gen b { font: 700 16px 'Plus Jakarta Sans', sans-serif; display: block; }
+.gen span { color: var(--mute); font-size: 14px; }
+.gen a { flex: none; padding: 11px 18px; border-radius: 999px; border: 1.5px solid var(--blue); color: var(--blue); font: 700 14px 'Plus Jakarta Sans', sans-serif; text-decoration: none; }
+.legal { max-width: 1120px; margin: 0 auto; padding: 22px 20px 40px; color: #6b778a; font-size: 12.5px; line-height: 1.6; }
+.legal a { color: #4f5b6e; }
+/* Form page */
+.fwrap { max-width: 720px; margin: 0 auto; padding: 22px 16px 32px; }
+.fhead { text-align: center; margin: 6px 0 18px; }
+.fhead h1 { font: 800 28px/1.2 'Plus Jakarta Sans', sans-serif; margin: 0 0 6px; color: var(--ink); letter-spacing: -.01em; }
+.fhead p { margin: 0; color: var(--mute); }
+.card { background: #fff; border-radius: 22px; box-shadow: 0 18px 50px rgba(6,20,50,.12); overflow: hidden; border: 1px solid var(--line); }
+.fbody { padding: 26px; }
+.frame { width: 100%; min-height: 1100px; border: 0; display: block; }
+.cont { text-align: center; }
+.cont h2 { font: 800 22px 'Plus Jakarta Sans', sans-serif; margin: 0 0 8px; }
+.cont p { color: var(--mute); margin: 0 0 18px; line-height: 1.5; }
+.cont .go { display: inline-flex; align-items: center; justify-content: center; width: 100%; text-decoration: none; }
+.prov { border-top: 1px solid var(--line); padding: 12px 26px; display: flex; justify-content: space-between; gap: 10px; color: var(--mute); font-size: 12.5px; background: #fbfcfe; }
+.back { display: block; text-align: center; margin-top: 14px; color: var(--mute); font-size: 14px; }
+/* Partner demo (only with ?demo=1) */
+.demo { display: flex; align-items: center; justify-content: space-between; gap: 10px; background: repeating-linear-gradient(-45deg,#fff7e3,#fff7e3 10px,#ffefc4 10px,#ffefc4 20px); border-bottom: 1px dashed #e7b64a; padding: 10px 16px; font: 700 12.5px 'Plus Jakarta Sans', sans-serif; color: #7a5200; }
+.demo small { font: 500 12px Inter, sans-serif; }
+.prog { display: flex; align-items: center; gap: 10px; font: 600 12.5px 'Plus Jakarta Sans', sans-serif; color: var(--mute); margin-bottom: 18px; }
+.prog .t { flex: 1; height: 7px; background: var(--line); border-radius: 9px; overflow: hidden; }
+.prog .t i { display: block; width: 10%; height: 100%; background: var(--blue); }
+.q { font: 800 24px/1.25 'Plus Jakarta Sans', sans-serif; text-align: center; margin: 0 0 18px; }
+.ch { display: grid; grid-template-columns: repeat(3,1fr); gap: 10px; }
+.c { border: 1.5px solid #cfd8e6; border-radius: 14px; padding: 15px 10px; text-align: center; font: 600 15.5px 'Plus Jakarta Sans', sans-serif; color: #1f2d49; }
+@media (max-width: 860px) {
+  .hero { grid-template-columns: 1fr; padding: 26px 16px 30px; gap: 22px; }
+  h1 { font-size: 33px; }
+  .lede { font-size: 15.5px; }
+  .zip { flex-direction: column; }
+  .zip input { flex: none; height: 54px; }
+  .go { width: 100%; }
+  .side { display: none; }
+  .bar { padding: 12px 16px; gap: 8px; }
+  .brand { font-size: 17px; }
+  .brand img { width: 30px; height: 30px; }
+  .pb { min-height: 38px; padding: 0 12px; font-size: 12.5px; }
+  .lg { display: none; } .sm { display: inline; }
+  .wrap { padding: 0 16px; }
+  .gen { flex-wrap: wrap; }
+  .fbody { padding: 20px 18px; }
+  .fhead h1 { font-size: 23px; }
+  .q { font-size: 21px; }
+  .ch { grid-template-columns: 1fr 1fr; }
+  .prov { flex-direction: column; gap: 2px; padding: 12px 18px; }
+}
+</style>
+</head>
+<body>
+<header class="top">
+  <div class="bar">
+    <a class="brand" href="/"><img src="/logo-mark.png" alt="" width="34" height="34"><span>AI Insure<b>Genie</b></span></a>
+    <a class="pb pb-call" id="call" href="#" hidden><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg><span class="lg">Call an agent</span><span class="sm">Call</span></a>
+    <a class="pb pb-ask" href="https://chat.aiinsuregenie.com/" rel="noopener">Ask Genie</a>
+  </div>
+  <section class="hero" id="v-zip">
+    <div>
+      <span class="pill">Free · No obligation · Licensed partner</span>
+      <h1 id="h1"><span>Compare car insurance quotes</span></h1>
+      <p class="lede">Enter your ZIP code and fill in one short form from our quoting partner to see options from insurers in your area.</p>
+      <form class="zip" id="zipform" novalidate>
+        <label for="zipin" class="sr-only" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)">ZIP code</label>
+        <input id="zipin" name="zip" inputmode="numeric" autocomplete="postal-code" maxlength="5" placeholder="Enter ZIP code">
+        <button class="go" type="submit">See my rates &rarr;</button>
+      </form>
+      <p class="err" id="ziperr" aria-live="polite"></p>
+      <div class="ticks"><span>Takes about 2 minutes</span><span>Free to compare</span><span>No obligation to buy</span></div>
+    </div>
+    <div class="side">
+      <h2>How it works</h2>
+      <div class="st"><i>1</i>Enter your ZIP code.</div>
+      <div class="st"><i>2</i>Answer a few questions about you and your car.</div>
+      <div class="st"><i>3</i>Our partner shows options from insurers in your area. You choose, or walk away.</div>
+    </div>
+  </section>
+</header>
+
+<main>
+  <div class="fwrap" id="v-form" hidden>
+    <div class="fhead"><h1 id="fh1">Compare quotes</h1><p id="fsub">Takes about 2 minutes</p></div>
+    <div class="card">
+      <div id="fslot"></div>
+      <div class="prov"><span id="provname">Form provided by our quoting partner</span><span>Partners may pay us · It doesn't change your price</span></div>
+    </div>
+    <a class="back" href="/quote/">&larr; Change ZIP code</a>
+  </div>
+
+  <div class="wrap">
+    <div class="gen"><img src="/logo-mark.png" alt="" width="42" height="42"><div><b>Not sure what you need?</b><span>SR-22, DUI, a lapse or rideshare? Ask Genie first.</span></div><a href="https://chat.aiinsuregenie.com/" rel="noopener">Ask Genie</a></div>
+  </div>
+  <p class="legal">AI InsureGenie is an AI assistant, not an insurance company or licensed agent. The quote form is provided and operated by our quoting partner, who may contact you about your quote request as described in their form. Partners may pay us a fee; this does not change the price you're quoted. Quotes, eligibility and final rates come from the partner or insurer. <a href="/privacy/">Privacy</a> · <a href="/how-we-make-money/">How we make money</a> · <a href="/terms/">Terms</a> · <a href="/do-not-sell/">Do Not Sell or Share My Personal Information</a></p>
+</main>
+
+<script>
+(function () {
+  var C = {{CONFIG}};
+  var API = 'https://api.aiinsuregenie.com';
+  var CHAT = 'https://chat.aiinsuregenie.com/';
+  var ZS = {"AL":[35000,36999],"AK":[99500,99999],"AZ":[85000,86599],"AR":[71600,72999],"CA":[90000,96199],"CO":[80000,81699],"CT":[6000,6999],"DE":[19700,19999],"DC":[20000,20599],"FL":[32000,34999],"GA":[30000,31999],"HI":[96700,96899],"ID":[83200,83899],"IL":[60000,62999],"IN":[46000,47999],"IA":[50000,52899],"KS":[66000,67999],"KY":[40000,42799],"LA":[70000,71499],"ME":[3900,4999],"MD":[20600,21999],"MA":[1000,2799],"MI":[48000,49999],"MN":[55000,56799],"MS":[38600,39799],"MO":[63000,65899],"MT":[59000,59999],"NE":[68000,69399],"NV":[88900,89899],"NH":[3000,3899],"NJ":[7000,8999],"NM":[87000,88499],"NY":[10000,14999],"NC":[27000,28999],"ND":[58000,58899],"OH":[43000,45999],"OK":[73000,74999],"OR":[97000,97999],"PA":[15000,19699],"RI":[2800,2999],"SC":[29000,29999],"SD":[57000,57799],"TN":[37000,38599],"TX":[75000,79999],"UT":[84000,84799],"VT":[5000,5999],"VA":[22000,24699],"WA":[98000,99499],"WV":[24700,26899],"WI":[53000,54999],"WY":[82000,83199]};
+  var NAMES = {AL:'Alabama',AK:'Alaska',AZ:'Arizona',AR:'Arkansas',CA:'California',CO:'Colorado',CT:'Connecticut',DE:'Delaware',DC:'District of Columbia',FL:'Florida',GA:'Georgia',HI:'Hawaii',ID:'Idaho',IL:'Illinois',IN:'Indiana',IA:'Iowa',KS:'Kansas',KY:'Kentucky',LA:'Louisiana',ME:'Maine',MD:'Maryland',MA:'Massachusetts',MI:'Michigan',MN:'Minnesota',MS:'Mississippi',MO:'Missouri',MT:'Montana',NE:'Nebraska',NV:'Nevada',NH:'New Hampshire',NJ:'New Jersey',NM:'New Mexico',NY:'New York',NC:'North Carolina',ND:'North Dakota',OH:'Ohio',OK:'Oklahoma',OR:'Oregon',PA:'Pennsylvania',RI:'Rhode Island',SC:'South Carolina',SD:'South Dakota',TN:'Tennessee',TX:'Texas',UT:'Utah',VT:'Vermont',VA:'Virginia',WA:'Washington',WV:'West Virginia',WI:'Wisconsin',WY:'Wyoming'};
+  function stateOfZip(z) { var n = parseInt(z, 10); for (var k in ZS) { if (n >= ZS[k][0] && n <= ZS[k][1]) return k; } return null; }
+  function $(id) { return document.getElementById(id); }
+  function esc(s) { return String(s).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); }
+
+  // Anonymous visit ID shared with the chat's format; no cookies.
+  var sid = null;
+  try { sid = sessionStorage.getItem('aig-qsid'); } catch (e) {}
+  if (!sid) { sid = 's' + Math.random().toString(36).slice(2, 12) + Date.now().toString(36); try { sessionStorage.setItem('aig-qsid', sid); } catch (e) {} }
+  var dns = false; try { dns = localStorage.getItem('aig-dns') === '1' || navigator.globalPrivacyControl === true; } catch (e) {}
+  var utm = {}; try { var u = new URLSearchParams(location.search); ['utm_source', 'utm_medium', 'utm_campaign', 'utm_content', 'pub'].forEach(function (k) { if (u.get(k)) utm[k] = u.get(k).slice(0, 80); }); } catch (e) {}
+  function track(type, extra) {
+    try {
+      var body = Object.assign({ type: type, session_id: sid, dns: dns, source: 'quote_page' }, utm, extra || {});
+      fetch(API + '/api/event', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(body), keepalive: true }).catch(function () {});
+    } catch (e) {}
+  }
+
+  if (C.callNumber) { var cl = $('call'); cl.href = 'tel:' + C.callNumber.replace(/[^\d+]/g, ''); cl.hidden = false; cl.addEventListener('click', function () { track('qp_call'); }); }
+
+  var params = new URLSearchParams(location.search);
+  var zip = (params.get('zip') || '').replace(/\D/g, '').slice(0, 5);
+  var demo = params.get('demo') === '1';
+
+  function partnerUrl(st) {
+    var url;
+    try { url = new URL(C.url); } catch (e) { return null; }
+    if (C.zipParam) url.searchParams.set(C.zipParam, zip);
+    if (C.subParam) url.searchParams.set(C.subParam, sid);
+    if (C.stateParam && st) url.searchParams.set(C.stateParam, st);
+    return url.toString();
+  }
+
+  if (/^\d{5}$/.test(zip)) {
+    // ---- Form page ----
+    var st = stateOfZip(zip);
+    $('v-zip').hidden = true; $('v-form').hidden = false;
+    $('fh1').textContent = 'Compare quotes for ZIP ' + zip;
+    $('fsub').textContent = (st ? NAMES[st] + ' · ' : '') + 'Takes about 2 minutes';
+    if (C.partnerName) $('provname').innerHTML = 'Form provided by <b>' + esc(C.partnerName) + '</b>';
+    var slot = $('fslot'), mode = demo ? 'demo' : C.mode;
+    if (mode === 'iframe' && partnerUrl(st)) {
+      var f = document.createElement('iframe');
+      f.className = 'frame'; f.src = partnerUrl(st); f.title = 'Quote form from ' + (C.partnerName || 'our quoting partner');
+      f.setAttribute('loading', 'eager'); f.setAttribute('referrerpolicy', 'strict-origin-when-cross-origin');
+      slot.appendChild(f);
+      track('qp_partner_open', { state: st, mode: 'iframe' });
+    } else if (mode === 'link' && partnerUrl(st)) {
+      slot.innerHTML = '<div class="fbody cont"><h2>Your quote form is ready</h2><p>Continue to ' + esc(C.partnerName || 'our quoting partner') + ' to answer a few questions about you and your car. It takes about 2 minutes, and there’s no obligation to buy.</p><a class="go" id="pgo" href="' + esc(partnerUrl(st)) + '" rel="nofollow sponsored noopener">Continue to my quotes &rarr;</a></div>';
+      $('pgo').addEventListener('click', function () { track('qp_partner_open', { state: st, mode: 'link' }); });
+    } else if (mode === 'demo') {
+      slot.innerHTML = '<div class="demo">PARTNER FORM AREA <small>Your quote form is embedded here</small></div><div class="fbody"><div class="prog">Progress <span class="t"><i></i></span>10%</div><p class="q">Vehicle year</p><div class="ch">' + ['2025', '2024', '2023', '2022', '2021', '2020', '2019', '2018', 'Older'].map(function (y) { return '<div class="c">' + y + '</div>'; }).join('') + '</div></div>';
+    } else {
+      // No partner form connected yet: send them to Genie's matching with the state filled in.
+      document.querySelector('.prov').hidden = true;
+      var to = CHAT + '#start=quote' + (st ? '&state=' + encodeURIComponent(NAMES[st]) : '');
+      slot.innerHTML = '<div class="fbody cont"><h2>Let’s find your match</h2><p>Genie will ask a few quick questions and show quoting partners that fit' + (st ? ' in ' + esc(NAMES[st]) : '') + '. No phone number needed.</p><a class="go" id="pgo" href="' + esc(to) + '" rel="noopener">Continue &rarr;</a></div>';
+      $('pgo').addEventListener('click', function () { track('qp_partner_open', { state: st, mode: 'chat' }); });
+    }
+    if (!demo) track('qp_zip', { state: st });
+  } else {
+    // ---- ZIP page ----
+    track('qp_view');
+    fetch(API + '/api/geo').then(function (r) { return r.ok ? r.json() : null; }).then(function (j) {
+      if (j && NAMES[j.state]) $('h1').innerHTML = esc(NAMES[j.state]) + ' drivers: <span>compare car insurance quotes</span>';
+    }).catch(function () {});
+    $('zipin').addEventListener('input', function () { this.value = this.value.replace(/\D/g, '').slice(0, 5); $('ziperr').textContent = ''; });
+    $('zipform').addEventListener('submit', function (e) {
+      e.preventDefault();
+      var z = $('zipin').value;
+      if (!/^\d{5}$/.test(z) || !stateOfZip(z)) { $('ziperr').textContent = 'Please enter a 5-digit US ZIP code.'; $('zipin').focus(); return; }
+      var q = new URLSearchParams(location.search); q.set('zip', z);
+      location.href = '/quote/?' + q.toString();
+    });
+  }
+})();
+</script>
+</body>
+</html>
