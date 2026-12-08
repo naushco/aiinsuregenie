@@ -328,6 +328,16 @@ body.home2.has-resume .mcta { display: none !important; }
 @media (prefers-reduced-motion: reduce) { .home2 * { transition: none !important; } }
 .home2 .mcta .btn { background: var(--gold); color: var(--navy); border-color: var(--gold); border-radius: 999px; font-weight: 700; }
 @media (max-width: 959.98px) { body.home2.has-mcta .h-foot { padding-bottom: 72px; } }
+
+.h-quick { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 14px; margin: 18px 0 4px; padding-top: 16px; border-top: 1px solid rgba(255,255,255,.14); }
+.h-quick-or { font-weight: 600; color: #fff; }
+.h-qq { display: inline-flex; align-items: center; gap: 8px; min-height: 46px; padding: 0 22px; border-radius: 999px; border: 1.5px solid rgba(255,255,255,.55); color: #fff !important; font-weight: 700; text-decoration: none; }
+.h-qq:hover { background: rgba(255,255,255,.08); border-color: #fff; }
+.h-quick small { flex-basis: 100%; color: rgba(255,255,255,.62); font-size: 13px; }
+.h-links .ask-genie { border-color: rgba(255,255,255,.55); color: #fff !important; }
+.h-links .ask-genie:hover { background: rgba(255,255,255,.08); border-color: #fff; }
+.mcta-ask { color: var(--navy); font-weight: 600; text-decoration: underline; text-underline-offset: 3px; white-space: nowrap; }
+@media (max-width: 760px) { .h-links .ask-genie { display: none; } .h-qq { flex: 1; justify-content: center; } }
 </style>
 </head>
 <body class="home2">
@@ -341,7 +351,8 @@ body.home2.has-resume .mcta { display: none !important; }
       <a href="#tools">Free tools</a>
       <a href="/blog/">Guides</a>
       <a class="es" href="/es/" hreflang="es" lang="es">Español</a>
-      <a class="h-btn caps" href="https://chat.aiinsuregenie.com/#start=quote" rel="noopener">Get my quote</a>
+      <a class="h-btn ghost ask-genie" href="https://chat.aiinsuregenie.com/#start=ask" rel="noopener">Ask Genie</a>
+      <a class="h-btn caps" href="/quote" rel="nofollow sponsored">Get my quote</a>
     </div>
   </nav>
 </header>
@@ -365,6 +376,11 @@ body.home2.has-resume .mcta { display: none !important; }
             <a href="https://chat.aiinsuregenie.com/#start=quote&situation=rideshare" rel="noopener">Rideshare driver coverage</a>
           </div>
         </form>
+        <div class="h-quick">
+          <span class="h-quick-or">Just want a quote?</span>
+          <a class="h-qq" href="/quote" rel="nofollow sponsored">Get quotes now <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+          <small>Opens our partner's quote form · Free · Partners may pay us</small>
+        </div>
         <div class="h-ticks">
           <span><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#7fd1b0" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg>Licensed partners only</span>
           <span><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#7fd1b0" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg>Details go only to the partner you pick</span>
@@ -541,7 +557,7 @@ body.home2.has-resume .mcta { display: none !important; }
           </fieldset>
           <div class="h-meter" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
           <p class="h-verdict" id="check-h" aria-live="polite">Tick what applies to see if now is a good time.</p>
-          <a class="h-btn" id="check-go" href="https://chat.aiinsuregenie.com/#start=quote" rel="noopener">Get my quote →</a>
+          <a class="h-btn" id="check-go" href="/quote" rel="nofollow sponsored">Get my quote →</a>
         </div>
       </div>
     </div>
@@ -599,7 +615,7 @@ body.home2.has-resume .mcta { display: none !important; }
   <span class="t"><b id="h-resume-t">Continue your match</b><small id="h-resume-s">Saved on this device</small></span>
   <span class="go" id="h-resume-go">Continue</span>
 </a>
-<div class="mcta" id="mcta" aria-hidden="true"><small>Free. No obligation.</small><a class="btn btn-sun" href="https://chat.aiinsuregenie.com/#start=quote" rel="noopener" tabindex="-1">Get my quote →</a></div>
+<div class="mcta" id="mcta" aria-hidden="true"><a class="mcta-ask" href="https://chat.aiinsuregenie.com/#start=ask" rel="noopener" tabindex="-1">Ask Genie</a><a class="btn btn-sun" href="/quote" rel="nofollow sponsored" tabindex="-1">Get my quote →</a></div>
 
 <footer class="h-foot">
   <div class="h-wrap">
