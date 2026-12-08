@@ -5,7 +5,7 @@ description: What car insurance costs for young and new drivers at 16, 17, 18, 1
 path: new-driver-car-insurance
 lang: en
 date: 2026-11-01
-updated: 2026-11-11
+updated: 2026-12-08
 genie: new-driver
 ---
 
@@ -54,11 +54,20 @@ If a new teen driver lives with you, they need to be insured, and insurers expec
 
 Most families don't pay more while a teen only has a permit, but you should **call your insurer before the permit**, because rules differ by company. Our [learner's permit guide](/car-insurance-learners-permit/) covers when to add a permit driver and what happens at the driving test.
 
-## New driver, not a teen?
+## New driver over 25? What to expect
 
-If you're an adult buying your first policy, little history usually means a higher price at first. Compare several insurers, ask about every discount, and keep a clean record. Each year without claims or tickets helps.
+If you're an adult buying your first policy, little history usually means a higher price at first. The age-25 figures above assume a driver with a clean record and years behind the wheel, so a first-time driver at 25 or older can expect to pay more than that at the start. Compare several insurers, ask about every discount, and keep a clean record. Each year without claims or tickets helps.
 
 ## Common questions
+
+### How much is car insurance for a 16-year-old?
+About $10,387 a year for full coverage or $3,302 for state minimum on average, the highest of any age ([CarInsurance.com](https://www.carinsurance.com/average-rates-by-age.aspx)). Adding a 16-year-old to a parent's policy usually costs less than a separate policy.
+
+### How much is car insurance for a 17-year-old?
+About $8,614 a year for full coverage or $2,726 for state minimum on average ([CarInsurance.com](https://www.carinsurance.com/average-rates-by-age.aspx)).
+
+### Is car insurance cheaper for an 18-year-old female than a male?
+Usually a little. Teen boys pay up to about 9% more than girls at 16, and the gap narrows to about 2.5% by 19 ([The Zebra](https://www.thezebra.com/resources/car-insurance/teen-driving-report/)). Some states don't allow gender-based pricing.
 
 ### How much is car insurance for an 18-year-old?
 About $7,498 a year for full coverage or $2,300 for state minimum coverage on average, though prices vary a lot by state and insurer ([CarInsurance.com](https://www.carinsurance.com/average-rates-by-age.aspx)).

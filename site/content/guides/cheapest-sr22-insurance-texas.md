@@ -5,6 +5,7 @@ description: 2026 SR-22 insurance prices in Texas by company, from about $51 a m
 path: cheapest-sr22-insurance-texas
 lang: en
 date: 2026-11-15
+updated: 2026-12-08
 genie: sr22-tx
 ---
 
@@ -71,10 +72,14 @@ Usually a one-time fee of $15 to $50, charged by the insurer.
 ### How long do I need an SR-22 in Texas?
 Usually two years. See our [Texas SR-22 guide](/sr22-insurance/texas/) for when the clock starts.
 
+### What is the cheapest SR-22 insurance in Harris, Dallas or Tarrant County?
+Insurers price by ZIP code, so check quotes for your address. Average car insurance costs more in Houston (Harris) and Dallas than in Fort Worth (Tarrant) or the Texas average ([The Zebra](https://www.thezebra.com/auto-insurance/texas-car-insurance/)); see our [Texas SR-22 guide](/sr22-insurance/texas/) for city figures.
+
 ### Can I get a cheaper SR-22 without a car?
 Yes. A non-owner SR-22 policy is usually cheaper because it doesn't insure a vehicle.
 
 ## Sources
 
+- [The Zebra: car insurance in Texas, by city (November 2026)](https://www.thezebra.com/auto-insurance/texas-car-insurance/)
 - [Insurify: SR-22 insurance in Texas (updated November 2026)](https://insurify.com/car-insurance/texas/sr-22-car-insurance)
 - [ValuePenguin: cheapest car insurance in Texas (updated October 2026)](https://www.valuepenguin.com/auto-insurance/texas/companies)
