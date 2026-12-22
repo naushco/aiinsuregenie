@@ -5,7 +5,7 @@ description: SR-22 insurance in plain words: what the SR-22 form is, who needs o
 path: sr22-insurance
 lang: en
 date: 2026-11-01
-updated: 2026-12-08
+updated: 2026-12-22
 genie: sr22
 ---
 
@@ -34,7 +34,7 @@ Your court or DMV paperwork will say whether you need an SR-22, and for how long
 
 ## How long you need an SR-22
 
-In most states it's required for **three years**, but the start date and rules vary, so check with your state ([Nationwide](https://www.nationwide.com/lc/resources/auto-insurance/articles/what-is-an-sr-22)). Texas, for example, requires two years ([Texas DPS](https://www.dps.texas.gov/node/676); see our [Texas SR-22 guide](/sr22-insurance/texas/)).
+In most states it's required for **three years**, but the start date and rules vary, so check with your state ([Nationwide](https://www.nationwide.com/lc/resources/auto-insurance/articles/what-is-an-sr-22)). Texas, for example, requires two years ([Texas DPS](https://www.dps.texas.gov/node/676); see our [Texas SR-22 guide](/sr22-insurance/texas/)). See how long each state requires it in our [SR-22 requirements by state](/sr22-insurance/by-state/) table.
 
 ## What happens if your coverage lapses
 

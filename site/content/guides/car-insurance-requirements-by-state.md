@@ -18,7 +18,7 @@ Limits are written as **bodily injury per person / per accident**, then **proper
 
 - **PIP** (personal injury protection) pays your own medical bills no matter who caused the crash. States that require it are often called no-fault states.
 - **UM/UIM** (uninsured / underinsured motorist) pays you when the other driver has no insurance or too little.
-- **Proof filing** is the form your insurer files with the state after serious violations. Most states use an [SR-22](/sr22-insurance/). Florida and Virginia also use the stricter FR-44 for DUI-related convictions ([NerdWallet](https://www.nerdwallet.com/blog/insurance/car-insurance-basics/sr22-insurance/)).
+- **Proof filing** is the form your insurer files with the state after serious violations. Most states use an [SR-22](/sr22-insurance/); see [how long each state requires it](/sr22-insurance/by-state/). Florida and Virginia also use the stricter FR-44 for DUI-related convictions ([NerdWallet](https://www.nerdwallet.com/blog/insurance/car-insurance-basics/sr22-insurance/)).
 
 ## Minimum car insurance by state
 
